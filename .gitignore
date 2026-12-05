@@ -1,0 +1,15 @@
+﻿# Arquivos de compilação
+bin/
+obj/
+
+# Configurações do Visual Studio
+.vs/
+*.user
+*.suo
+
+# Arquivos temporários
+*.log
+
+# Configurações e segredos
+appsettings.json
+appsettings.*.json
